@@ -48308,7 +48308,7 @@ ahx(a){this.an(new A.a35(this,a))},
 xa(a){return this.a5n(a)},
 a5n(a){var s=0,r=A.V(t.N),q,p,o,n,m
 var $async$xa=A.W(function(b,c){if(b===1)return A.S(c,r)
-while(true)switch(s){case 0:p=A.iL("https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=AIzaSyDn55Q92BqusH6M2sMDtGPLBaGgqADOBOw")
+while(true)switch(s){case 0:p=A.iL("https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=")
 o=t.N
 n=A.k(["Content-Type","application/json"],o,o)
 s=3
